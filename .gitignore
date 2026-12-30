@@ -1,0 +1,40 @@
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local backup / old files
+_archive/
+
+# VS Code & editor temp files
+tempCodeRunnerFile.py
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# Generated demo / output files (input samples stay tracked)
+data/file_handling_demo.txt
+data/employee_writer_demo.csv
+data/employees_updated_demo.json
+data/cleaned_employee.csv
+data/output.txt
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Java compiled files
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

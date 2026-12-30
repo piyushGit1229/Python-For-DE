@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "name": "Piyush",
+        "salary": 50000
+    },
+    {
+        "id": 2,
+        "name": "Nigs",
+        "salary": 1000
+    },
+    {
+        "id": 3,
+        "name": "Whites",
+        "salary": 50000
+    },
+    {
+        "id": 4,
+        "name": "Slavixs",
+        "salary": 500
+    },
+    {
+        "id": 5,
+        "name": "Hiroshima",
+        "salary": 10000
+    },
+    {
+        "id": 1,
+        "name": "Malkhan"
+    },
+    {
+        "id": 2,
+        "name": "Tika"
+    }
+]
